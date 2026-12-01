@@ -151,11 +151,10 @@ API REST para gerenciamento de agendamentos de serviços, construída em **Java*
 </p>
 
 **Funcionalidades (CRUD completo)**
--  Criar agendamento, com validação de horário já ocupado para o mesmo serviço
--  Listar agendamentos de um dia específico
--  Atualizar um agendamento existente
--  Remover um agendamento
----
+- Criar agendamento, com validação de horário já ocupado para o mesmo serviço
+- Listar agendamentos de um dia específico
+- Atualizar um agendamento existente
+- Remover um agendamento
 
 **Destaques Técnicos**
 - Arquitetura em camadas (Controller, Service, Repository, Entity)
@@ -163,7 +162,38 @@ API REST para gerenciamento de agendamentos de serviços, construída em **Java*
 - Regra de negócio no Service para impedir duplo agendamento no mesmo horário
 - Banco de dados H2 em memória, com console web habilitado para testes
 - Lombok para redução de boilerplate
+
 🔗 [Ver repositório](https://github.com/lucas-the-st8ic/agenda-de-horarios) &nbsp;|&nbsp; 📄 [Documentação da API](https://github.com/lucas-the-st8ic/agenda-de-horarios#readme)
+
+---
+
+### 🅿️ [EasyPark](https://github.com/lucas-the-st8ic/easypark) &nbsp; ![Em Construção](https://img.shields.io/badge/Status-Em%20Construção-yellow?style=flat-square)
+
+API REST para gerenciamento inteligente de estacionamentos e estadias de veículos, construída em **Java** com **Spring Boot** e **PostgreSQL**, aplicando arquitetura MVC em camadas, controle de vagas por categoria e regras de validação de placas.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java" height="35"/>
+  <img src="https://skillicons.dev/icons?i=spring" height="35"/>
+  <img src="https://skillicons.dev/icons?i=postgres" height="35"/>
+  <img src="https://skillicons.dev/icons?i=maven" height="35"/>
+</p>
+
+**Funcionalidades (Em desenvolvimento)**
+- ✅ Cadastro e consulta de veículos com validação de placas (padrão antigo e Mercosul) e elegibilidade para vagas preferenciais
+- ✅ Carga inicial automatizada de unidades e vagas categorizadas (`COMUM`, `IDOSO`, `PCD`) via `CommandLineRunner`
+- 🚧 Controle de entrada e saída de veículos com alocação dinâmica de vagas e cálculo de tarifa
+- 🚧 Consulta de localização do veículo pela placa e visão geral de ocupação por estacionamento
+
+**Destaques Técnicos**
+- Arquitetura em camadas (Controller, Service, Repository, Model, DTOs)
+- Persistência relacional com **PostgreSQL**, *Sequences* customizadas e restrições de unicidade
+- Validação de entrada com **Jakarta Bean Validation** (`@Valid`, `@Pattern`) e normalização centralizada (`PlacaUtil`)
+- Tratamento global de exceções com `@RestControllerAdvice` e respostas padronizadas (`ApiError`)
+- Uso de **Java Records** para DTOs imutáveis e **Lombok**
+
+🔗 [Ver repositório](https://github.com/lucas-the-st8ic/easypark) &nbsp;|&nbsp; 🚧 *Projeto em desenvolvimento ativo*
+
+---
  
 <!--
 Próximos projetos entrarão aqui, seguindo o mesmo padrão:
