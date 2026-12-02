@@ -80,7 +80,7 @@ Estudante de Análise e Desenvolvimento de Sistemas • Focado em Back-end • C
 
 ---
 
-# 👨🏽‍💻 Sobre mim
+#  Sobre mim
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas**  
 🏫 Universidade **Anhembi Morumbi**
@@ -125,19 +125,6 @@ Estudante de Análise e Desenvolvimento de Sistemas • Focado em Back-end • C
 
 ---
 
-
-# 🐍 Contribuições
-
-<img src="https://raw.githubusercontent.com/lucas-the-st8ic/lucas-the-st8ic/output/snake.svg" alt="Snake animation" />
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucas-the-st8ic/lucas-the-st8ic/output/github-contribution-grid-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucas-the-st8ic/lucas-the-st8ic/output/github-contribution-grid-snake.svg">
-<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lucas-the-st8ic/lucas-the-st8ic/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
 # 📂 Projetos em destaque
 
 ### 🗓️ [Agenda de Horários](https://github.com/lucas-the-st8ic/agenda-de-horarios)
@@ -165,6 +152,7 @@ API REST para gerenciamento de agendamentos de serviços, construída em **Java*
 
 🔗 [Ver repositório](https://github.com/lucas-the-st8ic/agenda-de-horarios) &nbsp;|&nbsp; 📄 [Documentação da API](https://github.com/lucas-the-st8ic/agenda-de-horarios#readme)
 
+---
 ---
 
 ### 🅿️ [EasyPark](https://github.com/lucas-the-st8ic/easypark) &nbsp; ![Em Construção](https://img.shields.io/badge/Status-Em%20Construção-yellow?style=flat-square)
@@ -194,6 +182,10 @@ API REST para gerenciamento inteligente de estacionamentos e estadias de veícul
 🔗 [Ver repositório](https://github.com/lucas-the-st8ic/easypark) &nbsp;|&nbsp; 🚧 *Projeto em desenvolvimento ativo*
 
 ---
+
+# 🐍 Contribuições
+
+<img src="https://raw.githubusercontent.com/lucas-the-st8ic/lucas-the-st8ic/output/snake.svg" alt="Snake animation" />
  
 <!--
 Próximos projetos entrarão aqui, seguindo o mesmo padrão:
